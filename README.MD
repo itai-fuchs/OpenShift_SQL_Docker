@@ -1,1 +1,0 @@
-OpenShift_SQL_Docker PROJECT
